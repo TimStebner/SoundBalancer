@@ -39,3 +39,6 @@ xcuserdata/
 # Environment / Local Secrets
 .env
 *.env.local
+
+# Progress and handoff notes do not belong in this public repository
+/PROGRESS.md
