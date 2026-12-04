@@ -1,6 +1,6 @@
 # AGENTS.md – SoundBalancer
 
-Rules for coding agents working in this public repository. Goals and structure: [PRODUCT.md](PRODUCT.md).
+Rules for coding agents working in this public repository. Goals and structure: [PROJECT.md](PROJECT.md). A `PRODUCT.md` belongs to the impeccable design skill.
 
 ## Project
 

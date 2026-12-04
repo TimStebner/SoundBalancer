@@ -1,4 +1,4 @@
-# PRODUCT.md – SoundBalancer
+# PROJECT.md – SoundBalancer
 
 > Goals and basic structure. Update when these change, not after every session.
 > First version 2026-12-04, derived from `README.md`, `Package.swift`, `Config/Info.plist`, `Makefile` and `scripts/`.
